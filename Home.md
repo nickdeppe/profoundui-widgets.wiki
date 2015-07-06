@@ -1,4 +1,5 @@
-Welcome to the profoundui-widgets wiki!
+# profoundui-widgets
+Welcome to the profoundui-widgets wiki!  This repository contains custom widgets to be used in Profound UI.
 
 ## Widgets
 ### [[Grid Jumpto|Grid Jumpto]]
