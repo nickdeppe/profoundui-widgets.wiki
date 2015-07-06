@@ -1,6 +1,8 @@
 # Grid Jumpto
 Displays a horizontal bar containing letters and/or numbers as links.  The user can click on one of the links to be taken to a section of a grid.  For instance, if a grid contains a list of customer names, and the user clicks on "F", the application will automatically position the grid to the customers that begin with "F".
 
+![Grid Jumpto Widget](https://raw.githubusercontent.com/nickdeppe/profoundui-widgets/master/gridjumpto.png)
+
 ## Usage
 
 1. Set the list of characters in the value field.  By default, this field is set to ABCDEFGHIJKLMNOPQRSTUVWXYZ.  You can add numbers or special characters.
